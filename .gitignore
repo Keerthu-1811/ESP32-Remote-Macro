@@ -1,0 +1,16 @@
+# Compiled binaries
+*.hex
+*.elf
+*.bin
+
+# Build directories
+build/
+bin/
+out/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
